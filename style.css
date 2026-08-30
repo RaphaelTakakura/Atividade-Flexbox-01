@@ -37,6 +37,7 @@ h1 {
 }
 
 .cor2 {
+    order: 1;
     align-self: flex-end;
     background-color: #63B1BC;
 }
